@@ -1,5 +1,5 @@
 # VLAN Configuration Lab
-
+![Topology](topology.png)
 ## Objective
 
 Create multiple VLANs and allow communication between different VLANs using Router-on-a-Stick.
